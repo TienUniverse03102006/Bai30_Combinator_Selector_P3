@@ -1,0 +1,11 @@
+/* div p {
+  color: aquamarine;
+} */
+.loichuc p {
+  color: blueviolet;
+  font-size: 30px;
+}
+div > p {
+  color: yellowgreen;
+  /* Tác động lên thẻ p là con trực tiếp của thẻ div */
+}

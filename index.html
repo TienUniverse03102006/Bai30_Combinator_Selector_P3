@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>30 Combinator Selector P3</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Space selctors</h1>
+
+    <table>
+      <tr>
+        <th>Ký tự kết hợp</th>
+        <th colspan="1">Nội dung</th>
+        <th colspan="2">Ý nghĩa</th>
+      </tr>
+      <tr>
+        <td>space</td>
+        <td>Selector1 [space] selector2</td>
+        <td>S2 là con của s1 ></td>
+      </tr>
+    </table>
+
+    <h3>Universe</h3>
+    <h4 class="demo">I love you Miss Universe</h4>
+    <h5 class="demo demo2">Hola Elsavadir</h5>
+    <h5 id="line4">This year is a disator</h5>
+    <div>
+      <p>The universe always listen to a stuborn heard</p>
+      <p>Miss Universe 2021</p>
+      <p>Miss Universe 2022</p>
+      <p>Miss Universe 2023</p>
+    </div>
+    <div class="loichuc">
+      <p>Chuc cac ban hoc tot 1</p>
+      <p>Chuc cac ban hoc tot 2</p>
+    </div>
+    <h1>>selectors</h1>
+    <h2>element > element</h2>
+    <table>
+      <tr>
+        <th>Ký tự kết hợp</th>
+        <th>Nội dung</th>
+        <th>Ý nghĩa</th>
+      </tr>
+      <tr>
+        <td>></td>
+        <td>Selector1 > Selector2|</td>
+        <td>S2 là con trực tiếp của s1</td>
+      </tr>
+    </table>
+    <div class="universe">
+      <p>I hope that next year Miss Universe can come back with new boss</p>
+      <block>
+        <p>This year Miss Universe took place in Thailand</p>
+      </block>
+      <!-- Lúc này thẻ div có 2 con trực tiếp là p "I hope..." và block còn thẻ p trong block thì không phải -->
+    </div>
+  </body>
+</html>
